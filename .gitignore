@@ -1,0 +1,102 @@
+# MUSIC AI Local Studio — release-safe ignores
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local secrets / environment
+.env
+.env.*
+*.pem
+*.key
+credentials*
+*credentials*
+*token*
+*secret*
+
+# Runtime user data
+input/*
+!input/.gitkeep
+output/*
+!output/.gitkeep
+logs/*
+!logs/.gitkeep
+trash/*
+!trash/.gitkeep
+tmp/*
+!tmp/.gitkeep
+
+# Local reports / diagnostics / backups / audits
+*.log
+*.bak
+*.bak*
+*.old
+*.orig
+*.tmp
+*.snapshot*
+*_AUDIT_*
+*_DIAG_*
+*_PREFLIGHT_*
+*_REPORT_*
+START_*
+RESTART_*
+I18N_*
+V1_*
+V2_*
+V3_*
+V4_*
+V9_*
+V12_*
+V13_*
+V14_*
+V15_*
+V16_*
+V17_*
+V18_*
+.factory_clean/
+reports/
+test_run_*/
+test_4stems_*/
+
+# Browser/headless audit leftovers
+chrome-profile/
+BrowserMetrics*
+*.pma
+
+# User media / generated audio
+*.wav
+*.mp3
+*.mp4
+*.m4a
+*.flac
+*.aac
+*.ogg
+*.webm
+
+# Heavy model files: keep local, do not commit by accident
+models/**/*.onnx
+models/**/*.ckpt
+models/**/*.pt
+models/**/*.pth
+models/**/*.th
+models/**/*.safetensors
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+*.pid
+
+dashboard/*.pid

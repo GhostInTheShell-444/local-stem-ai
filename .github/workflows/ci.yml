@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  baseline:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate launcher syntax
+        run: bash -n dashboard/start_music_ai_dashboard.sh
+
+      - name: Compile dashboard
+        run: python -m py_compile dashboard/music_ai_dashboard.py
+        env:
+          PYTHONPYCACHEPREFIX: ${{ runner.temp }}/pycache
+
+      - name: Check whitespace
+        run: git diff --check
