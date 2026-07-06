@@ -15,4 +15,4 @@ tqdm==4.68.3
 onnx-weekly==1.23.0.dev20260629
 onnxruntime-gpu==1.27.0
 onnx2torch-py313==1.6.0
-rotary-embedding-torch==0.6.5
+rotary-embedding-torch==0.9.1
