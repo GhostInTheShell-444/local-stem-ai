@@ -11,7 +11,7 @@ scipy==1.18.0
 librosa==0.11.0
 soundfile==0.14.0
 requests==2.34.2
-tqdm==4.68.3
+tqdm==4.68.4
 onnx-weekly==1.23.0.dev20260629
 onnxruntime-gpu==1.27.0
 onnx2torch-py313==1.6.0
