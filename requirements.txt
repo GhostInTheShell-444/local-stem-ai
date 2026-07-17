@@ -4,7 +4,7 @@
 # Large model files are intentionally excluded from Git.
 
 audio-separator==0.44.2
-torch==2.12.1
+torch==2.13.0
 torchvision==0.27.1
 numpy==2.4.6
 scipy==1.18.0
